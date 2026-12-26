@@ -1,7 +1,7 @@
 # Monitoring model performance degradation in production
 
-**Name of interviewee:** ____________________
-**Date of assignment:** ____________________
+**Name of interviewee:** Gloria Kisser
+**Date of assignment:** 26/12/2026
 
 ## The model being monitored
 
